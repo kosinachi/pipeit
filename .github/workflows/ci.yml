@@ -15,6 +15,6 @@ jobs:
         run: bash tests/check.sh
 
       - name: Try my own action
-        uses: ./.github/actions/build-card
+        uses: ./.github/actions/build-card/action.yml
         with:
           name: kosi
