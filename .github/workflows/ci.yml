@@ -17,4 +17,4 @@ jobs:
       - name: Try my own action
         uses: ./.github/actions/build-card
         with:
-          name: kosi
+          name: kosinachi
