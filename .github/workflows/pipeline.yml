@@ -1,4 +1,4 @@
-name: kosi
+name: pipeline
 
 on:
   push:
